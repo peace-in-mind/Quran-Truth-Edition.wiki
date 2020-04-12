@@ -1,0 +1,18 @@
+Welcome to the Quran-Truth-Edition wiki!
+
+Quran-Truth-Edition
+Quaran 2.0 - "The almighty Allah and Jibrail and have commanded me to fix the Quaran. Allahu Akbar!"
+
+Made on github by "peace-in-mind"
+Language English & Arabic
+
+--------------------------------------------------------------------------------
+To install the Quran on Debian based Linux distro copy and paste into your shell
+                                   لتثبيت القرآن على نسخ توزيعة لينكس من ديبيان ولصقه في غلافك  
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+sudo apt install git
+
+git clone  https://github.com/peace-in-mind/Quran-Truth-Edition.git
+-------------------—------------------------------------------------------------
